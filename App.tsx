@@ -1,11 +1,18 @@
 import * as React from 'react';
-import { Platform } from 'react-native';
-import { useExpoRouter, ExpoRouterProvider } from '@expo/router';
+import { SafeAreaView, StyleSheet } from 'react-native';
+import { useExpoRouter } from 'expo-router';
 
 export default function App() {
   const router = useExpoRouter();
   
   return (
-    <ExpoRouterProvider router={router} />
+    <SafeAreaView style={styles.container} />
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+  },
+});
